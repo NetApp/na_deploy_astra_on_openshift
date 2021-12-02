@@ -5,6 +5,7 @@ ansible:
     output: acc_run.log
 #    register_status: requirements_run
     type: run
+    extra_vars_file: vars/vars.yml
 #  - playbook: playbook.yml
 #    include_tags: 
 #    skip_tags:
